@@ -1,0 +1,2 @@
+../Core/Src/lm35_driver.c:5:6:LM35_Init	16	static
+../Core/Src/lm35_driver.c:11:7:LM35_ReadTemp	16	static
